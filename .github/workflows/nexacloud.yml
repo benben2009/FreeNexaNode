@@ -1,4 +1,4 @@
-name: Deploy NexaCloud v4
+name: Deploy NexaCloud v4 retry
 on:
   push:
     branches: [main]
